@@ -37,6 +37,26 @@ No CSS required yet. Focus entirely on structure and meaning. Submit your GitHub
 </header> 
 
 <main>
+
+    <section id="interactive-lab">
+    <h2>Interactive DOM Lab</h2>
+
+    <!-- 1. Button changes content -->
+    <button id="message-btn" type="button">Show Welcome Tip</button>
+    <p id="status-message">Click the button to update this message.</p>
+
+    <!-- 2. Style changes on input -->
+    <label for="theme-text-input">Type a preview note (changes style live):</label>
+    <input id="theme-text-input" type="text" placeholder="Start typing...">
+    <p id="live-preview">Live preview box</p>
+
+    <!-- 3. Dynamic list -->
+    <label for="item-input">Add a task or note:</label>
+    <input id="item-input" type="text" placeholder="Enter an item">
+    <button id="add-item-btn" type="button">Add Item</button>
+    <ul id="dynamic-list"></ul>
+</section>
+
     <section id="HOME">
         <h2>Section 1: Home</h2>
         <p>This is the home section of my first web page. Here, I will introduce the content and purpose of the site.</p>
@@ -74,7 +94,7 @@ No CSS required yet. Focus entirely on structure and meaning. Submit your GitHub
 </footer>
 
 
-
+<script src="script.js"></script>
 
 </body>
 </html>
