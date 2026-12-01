@@ -3,26 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="stylesheet" href="STYLE.css">
+    <title>My First Web Page</title>
 </head>
 <body>
-    
-<!--               
-At least 5 different semantic elements (e.g., header, nav, main, section, article, footer, p, ul/ol)
-
-A correct heading hierarchy (h1 → h2 → h3 — not chosen for size)
-
-At least one image with a descriptive alt attribute
-
-At least one ordered or unordered list
-
-Valid document structure: doctype, html, head (with title), body
-
-No CSS required yet. Focus entirely on structure and meaning. Submit your GitHub repo URL.
--->  
 
 <header>
-    
     <div id="header-content">
         <h1>Welcome to My First Web Page</h1>
         <img src="https://via.placeholder.com/150" alt="Placeholder Image">
@@ -34,28 +20,28 @@ No CSS required yet. Focus entirely on structure and meaning. Submit your GitHub
             </ul>
         </nav>
     </div>
-</header> 
+</header>
 
 <main>
 
     <section id="interactive-lab">
-    <h2>Interactive DOM Lab</h2>
+        <h2>Interactive DOM Lab</h2>
 
-    <!-- 1. Button changes content -->
-    <button id="message-btn" type="button">Show Welcome Tip</button>
-    <p id="status-message">Click the button to update this message.</p>
+        <!-- 1. Button changes content -->
+        <button id="message-btn" type="button">Show Welcome Tip</button>
+        <p id="status-message">Click the button to update this message.</p>
 
-    <!-- 2. Style changes on input -->
-    <label for="theme-text-input">Type a preview note (changes style live):</label>
-    <input id="theme-text-input" type="text" placeholder="Start typing...">
-    <p id="live-preview">Live preview box</p>
+        <!-- 2. Style changes on input -->
+        <label for="theme-text-input">Type a preview note (changes style live):</label>
+        <input id="theme-text-input" type="text" placeholder="Start typing...">
+        <p id="live-preview">Live preview box</p>
 
-    <!-- 3. Dynamic list -->
-    <label for="item-input">Add a task or note:</label>
-    <input id="item-input" type="text" placeholder="Enter an item">
-    <button id="add-item-btn" type="button">Add Item</button>
-    <ul id="dynamic-list"></ul>
-</section>
+        <!-- 3. Dynamic list -->
+        <label for="item-input">Add a task or note:</label>
+        <input id="item-input" type="text" placeholder="Enter an item">
+        <button id="add-item-btn" type="button">Add Item</button>
+        <ul id="dynamic-list"></ul>
+    </section>
 
     <section id="HOME">
         <h2>Section 1: Home</h2>
@@ -70,29 +56,60 @@ No CSS required yet. Focus entirely on structure and meaning. Submit your GitHub
             <li>Point 2 about the website</li>
             <li>Point 3 about the website</li>
         </ul>
+
+        <!-- Bonus: filled in by script.js using fetch() -->
+        <h3>Live GitHub Profile</h3>
+        <div id="github-card" class="github-card" aria-live="polite"></div>
     </section>
 
     <section id="CONTACT">
         <h2>Section 3: Contact</h2>
         <p>If you have any questions or comments, please reach out to me through the contact form below.</p>
+
+        <form id="contact-form" action="#" method="POST" novalidate>
+
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required aria-describedby="name-error">
+                <span class="error-message" id="name-error" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required aria-describedby="email-error">
+                <span class="error-message" id="email-error" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" required aria-describedby="subject-error">
+                <span class="error-message" id="subject-error" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required aria-describedby="message-error"></textarea>
+                <span class="error-message" id="message-error" role="alert"></span>
+            </div>
+
+            <button type="submit">Send Message</button>
+            <p id="form-status" role="status"></p>
+        </form>
     </section>
 
-    
     <article>
         <h3>Article: Additional Information</h3>
-        <p>lorem ipsum dolor sit amet consectetur adipiscing elit qui nisi qui veniam qui consectetur est est mollitia et placeat sunt qui laborum et minim id animi 
-            vero et dolore imperdiet accusamus esse consequat voluptas proident libero quod ullamco quod ipsum ut dolor praesentium duis laboris culpa iusto est 
+        <p>lorem ipsum dolor sit amet consectetur adipiscing elit qui nisi qui veniam qui consectetur est est mollitia et placeat sunt qui laborum et minim id animi
+            vero et dolore imperdiet accusamus esse consequat voluptas proident libero quod ullamco quod ipsum ut dolor praesentium duis laboris culpa iusto est
             ullamco voluptatum
             .</p>
-
     </article>
 
 </main>
 
 <footer>
-    <p>&copy; 2026 My First Web Page. All rights reserved.</p>      
+    <p>&copy; 2026 My First Web Page. All rights reserved.</p>
 </footer>
-
 
 <script src="script.js"></script>
 
